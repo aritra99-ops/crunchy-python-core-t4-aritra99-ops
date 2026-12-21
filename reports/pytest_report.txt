@@ -1,0 +1,42 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- /Users/aritra/Desktop/crunchy-python-core-t4-aritra99-ops/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/aritra/Desktop/crunchy-python-core-t4-aritra99-ops
+collecting ... collected 34 items
+
+tests/test_analyse.py::test_total_market_cap PASSED                      [  2%]
+tests/test_analyse.py::test_total_volume PASSED                          [  5%]
+tests/test_analyse.py::test_bitcoin_dominance PASSED                     [  8%]
+tests/test_analyse.py::test_market_direction PASSED                      [ 11%]
+tests/test_analyse.py::test_top_rankings PASSED                          [ 14%]
+tests/test_analyse.py::test_empty_dataset PASSED                         [ 17%]
+tests/test_analyse.py::test_invalid_columns PASSED                       [ 20%]
+tests/test_analyse.py::test_save_analysis PASSED                         [ 23%]
+tests/test_clean.py::test_valid_records PASSED                           [ 26%]
+tests/test_clean.py::test_duplicate_removal PASSED                       [ 29%]
+tests/test_clean.py::test_missing_value_removal PASSED                   [ 32%]
+tests/test_clean.py::test_negative_price_removal PASSED                  [ 35%]
+tests/test_clean.py::test_symbol_normalisation PASSED                    [ 38%]
+tests/test_clean.py::test_empty_input PASSED                             [ 41%]
+tests/test_clean.py::test_missing_columns PASSED                         [ 44%]
+tests/test_clean.py::test_save_clean_data PASSED                         [ 47%]
+tests/test_deliver.py::test_summary_created PASSED                       [ 50%]
+tests/test_deliver.py::test_summary_statistics PASSED                    [ 52%]
+tests/test_deliver.py::test_market_cap_chart PASSED                      [ 55%]
+tests/test_deliver.py::test_price_change_chart PASSED                    [ 58%]
+tests/test_deliver.py::test_all_reports PASSED                           [ 61%]
+tests/test_deliver.py::test_unicode_chart_label PASSED                   [ 64%]
+tests/test_deliver.py::test_invalid_summary PASSED                       [ 67%]
+tests/test_deliver.py::test_invalid_chart_data PASSED                    [ 70%]
+tests/test_fetch.py::test_successful_fetch PASSED                        [ 73%]
+tests/test_fetch.py::test_request_limit PASSED                           [ 76%]
+tests/test_fetch.py::test_empty_response PASSED                          [ 79%]
+tests/test_fetch.py::test_invalid_response PASSED                        [ 82%]
+tests/test_fetch.py::test_connection_failure PASSED                      [ 85%]
+tests/test_fetch.py::test_http_failure PASSED                            [ 88%]
+tests/test_fetch.py::test_save_raw_data PASSED                           [ 91%]
+tests/test_fetch.py::test_raw_data_overwrite PASSED                      [ 94%]
+tests/test_pipeline.py::test_pipeline_idempotency PASSED                 [ 97%]
+tests/test_pipeline.py::test_failure_protection PASSED                   [100%]
+
+============================== 34 passed in 0.63s ==============================

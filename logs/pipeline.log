@@ -27,3 +27,81 @@ Traceback (most recent call last):
     raise effect
 requests.exceptions.ConnectionError: Simulated API connection failure
 2026-12-21 20:13:06,855 | ERROR | Previous successful outputs remain unchanged.
+2026-12-21 20:14:56,073 | INFO | Pipeline started | Date: 2026-01-01
+2026-12-21 20:14:56,074 | INFO | Stage 1: Fetch started
+2026-12-21 20:14:56,074 | INFO | Fetch completed | Records: 3
+2026-12-21 20:14:56,074 | INFO | Stage 2: Clean started
+2026-12-21 20:14:56,076 | INFO | Clean completed | Valid: 3 | Removed: 0
+2026-12-21 20:14:56,076 | INFO | Stage 3: Analyse started
+2026-12-21 20:14:56,077 | INFO | Analysis completed
+2026-12-21 20:14:56,077 | INFO | Stage 4: Deliver started
+2026-12-21 20:14:56,138 | INFO | Delivery completed | Reports: 3
+2026-12-21 20:14:56,138 | INFO | PIPELINE SUCCESS | Output: /private/var/folders/qd/qsb38wh55qs_r069m_kwp5n00000gn/T/pytest-of-aritra/pytest-0/test_pipeline_idempotency0/2026-01-01
+2026-12-21 20:14:56,138 | INFO | Pipeline started | Date: 2026-01-01
+2026-12-21 20:14:56,138 | INFO | Successful daily output already exists. Skipping.
+2026-12-21 20:14:56,139 | INFO | Pipeline started | Date: 2026-01-01
+2026-12-21 20:14:56,139 | INFO | Stage 1: Fetch started
+2026-12-21 20:14:56,140 | INFO | Fetch completed | Records: 3
+2026-12-21 20:14:56,140 | INFO | Stage 2: Clean started
+2026-12-21 20:14:56,141 | INFO | Clean completed | Valid: 3 | Removed: 0
+2026-12-21 20:14:56,141 | INFO | Stage 3: Analyse started
+2026-12-21 20:14:56,143 | INFO | Analysis completed
+2026-12-21 20:14:56,143 | INFO | Stage 4: Deliver started
+2026-12-21 20:14:56,204 | INFO | Delivery completed | Reports: 3
+2026-12-21 20:14:56,204 | INFO | PIPELINE SUCCESS | Output: /private/var/folders/qd/qsb38wh55qs_r069m_kwp5n00000gn/T/pytest-of-aritra/pytest-0/test_failure_protection0/2026-01-01
+2026-12-21 20:14:56,205 | INFO | Pipeline started | Date: 2026-01-02
+2026-12-21 20:14:56,205 | INFO | Stage 1: Fetch started
+2026-12-21 20:14:56,205 | ERROR | PIPELINE FAILED | Stage: fetch
+Traceback (most recent call last):
+  File "/Users/aritra/Desktop/crunchy-python-core-t4-aritra99-ops/run_pipeline.py", line 50, in run_pipeline
+    records = fetch_market_data()
+              ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+requests.exceptions.ConnectionError: Test failure
+2026-12-21 20:14:56,207 | ERROR | Previous successful outputs remain unchanged.
+2026-12-21 20:15:16,584 | INFO | Pipeline started | Date: 2026-01-01
+2026-12-21 20:15:16,584 | INFO | Stage 1: Fetch started
+2026-12-21 20:15:16,585 | INFO | Fetch completed | Records: 3
+2026-12-21 20:15:16,585 | INFO | Stage 2: Clean started
+2026-12-21 20:15:16,587 | INFO | Clean completed | Valid: 3 | Removed: 0
+2026-12-21 20:15:16,587 | INFO | Stage 3: Analyse started
+2026-12-21 20:15:16,588 | INFO | Analysis completed
+2026-12-21 20:15:16,589 | INFO | Stage 4: Deliver started
+2026-12-21 20:15:16,650 | INFO | Delivery completed | Reports: 3
+2026-12-21 20:15:16,650 | INFO | PIPELINE SUCCESS | Output: /private/var/folders/qd/qsb38wh55qs_r069m_kwp5n00000gn/T/pytest-of-aritra/pytest-1/test_pipeline_idempotency0/2026-01-01
+2026-12-21 20:15:16,651 | INFO | Pipeline started | Date: 2026-01-01
+2026-12-21 20:15:16,651 | INFO | Successful daily output already exists. Skipping.
+2026-12-21 20:15:16,652 | INFO | Pipeline started | Date: 2026-01-01
+2026-12-21 20:15:16,652 | INFO | Stage 1: Fetch started
+2026-12-21 20:15:16,652 | INFO | Fetch completed | Records: 3
+2026-12-21 20:15:16,652 | INFO | Stage 2: Clean started
+2026-12-21 20:15:16,654 | INFO | Clean completed | Valid: 3 | Removed: 0
+2026-12-21 20:15:16,654 | INFO | Stage 3: Analyse started
+2026-12-21 20:15:16,655 | INFO | Analysis completed
+2026-12-21 20:15:16,655 | INFO | Stage 4: Deliver started
+2026-12-21 20:15:16,716 | INFO | Delivery completed | Reports: 3
+2026-12-21 20:15:16,717 | INFO | PIPELINE SUCCESS | Output: /private/var/folders/qd/qsb38wh55qs_r069m_kwp5n00000gn/T/pytest-of-aritra/pytest-1/test_failure_protection0/2026-01-01
+2026-12-21 20:15:16,717 | INFO | Pipeline started | Date: 2026-01-02
+2026-12-21 20:15:16,717 | INFO | Stage 1: Fetch started
+2026-12-21 20:15:16,717 | ERROR | PIPELINE FAILED | Stage: fetch
+Traceback (most recent call last):
+  File "/Users/aritra/Desktop/crunchy-python-core-t4-aritra99-ops/run_pipeline.py", line 50, in run_pipeline
+    records = fetch_market_data()
+              ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+requests.exceptions.ConnectionError: Test failure
+2026-12-21 20:15:16,718 | ERROR | Previous successful outputs remain unchanged.
