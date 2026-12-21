@@ -14,6 +14,16 @@ ANALYSIS_FILE = Path("data/market_analysis.json")
 REPORT_DIR = Path("reports")
 
 
+
+def chart_label(coin, field="name"):
+    """Return a portable chart label."""
+    for key in (field, "name", "symbol"):
+        value = str(coin.get(key, "")).strip()
+        if value and value.isascii():
+            return value
+    return "Unicode asset"
+
+
 def generate_summary(results, output_dir=REPORT_DIR):
     """Generate a human-readable market summary."""
     output_dir = Path(output_dir)
@@ -93,7 +103,7 @@ def generate_market_cap_chart(results, output_dir=REPORT_DIR):
 
     coins = results["top_market_cap"]
 
-    names = [coin["name"] for coin in coins]
+    names = [chart_label(coin) for coin in coins]
     values = [coin["market_cap"] / 1e9 for coin in coins]
 
     fig, ax = plt.subplots(figsize=(11, 6))
@@ -133,7 +143,7 @@ def generate_price_change_chart(results, output_dir=REPORT_DIR):
         + results["top_losers"]
     )
 
-    names = [coin["symbol"] for coin in coins]
+    names = [chart_label(coin, "symbol") for coin in coins]
 
     changes = [
         coin["price_change_percentage_24h"]

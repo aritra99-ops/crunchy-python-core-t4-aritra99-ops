@@ -8,3 +8,22 @@
 2026-12-21 20:10:20,551 | INFO | Stage 4: Deliver started
 2026-12-21 20:10:20,663 | INFO | Delivery completed | Reports: 3
 2026-12-21 20:10:20,663 | INFO | PIPELINE SUCCESS | Output: outputs/2026-12-21
+2026-12-21 20:12:48,854 | INFO | Pipeline started | Date: 2026-12-21
+2026-12-21 20:12:48,854 | INFO | Successful daily output already exists. Skipping.
+2026-12-21 20:13:06,853 | INFO | Pipeline started | Date: 2026-12-21
+2026-12-21 20:13:06,854 | INFO | Stage 1: Fetch started
+2026-12-21 20:13:06,854 | ERROR | PIPELINE FAILED | Stage: fetch
+Traceback (most recent call last):
+  File "/Users/aritra/Desktop/crunchy-python-core-t4-aritra99-ops/run_pipeline.py", line 50, in run_pipeline
+    records = fetch_market_data()
+              ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+requests.exceptions.ConnectionError: Simulated API connection failure
+2026-12-21 20:13:06,855 | ERROR | Previous successful outputs remain unchanged.
