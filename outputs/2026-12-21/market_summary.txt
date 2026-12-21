@@ -1,0 +1,49 @@
+CRYPTOCURRENCY MARKET REPORT
+==================================================
+
+Source: CoinGecko
+Currency: USD
+
+MARKET OVERVIEW
+--------------------------------------------------
+Cryptocurrencies: 100
+Total market cap: $1,713,869,876,878.00
+24h trading volume: $77,432,179,170.00
+Average 24h change: -2.90%
+Bitcoin dominance (dataset): 52.79%
+Rising coins: 16
+Falling coins: 81
+Unchanged coins: 3
+
+TOP GAINERS
+--------------------------------------------------
+币安人生 (BinanceLife) (币安人生): +2.70%
+NEXO (NEXO): +1.54%
+JUST (JST): +1.24%
+Canton (CC): +0.51%
+Spiko EU T-Bills Money Market Fund (EUTBL): +0.42%
+
+TOP LOSERS
+--------------------------------------------------
+Ondo (ONDO): -24.26%
+Bitway (BTW): -21.73%
+MemeCore (M): -8.85%
+Arbitrum (ARB): -8.34%
+LayerZero (ZRO): -7.13%
+
+TOP CRYPTOCURRENCIES BY MARKET CAP
+--------------------------------------------------
+1. Bitcoin: $904,688,067,812.00
+2. Ethereum: $181,045,568,647.00
+3. Tether: $170,044,444,689.00
+4. USDC: $69,290,737,989.00
+5. BNB: $57,601,376,005.00
+6. XRP: $47,745,164,419.00
+7. Solana: $34,272,637,579.00
+8. Figure Heloc: $30,674,188,160.00
+9. TRON: $26,623,752,569.00
+10. Hyperliquid: $15,581,394,056.00
+
+==================================================
+Statistics cover the collected dataset only.
+For educational purposes, not investment advice.
