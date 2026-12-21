@@ -34,3 +34,17 @@ def sample_records():
             "price_change_percentage_24h": 0.0
         }
     ]
+
+
+@pytest.fixture(autouse=True)
+def isolate_pipeline_logs(monkeypatch):
+    """Prevent automated tests from modifying production logs."""
+    import logging
+
+    logger = logging.Logger("pipeline_test")
+    logger.addHandler(logging.NullHandler())
+
+    monkeypatch.setattr(
+        "run_pipeline.setup_logger",
+        lambda: logger
+    )
