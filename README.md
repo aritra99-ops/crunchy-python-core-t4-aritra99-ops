@@ -187,7 +187,7 @@ Manual execution is also supported for verification and troubleshooting.
 | 21 December 2026 | Manual GitHub Actions run #2 | Successful |
 | 21 December 2026 | Manual GitHub Actions run #3 | Successful |
 
-The manual cloud executions verify workflow operation. Scheduled execution evidence will be added after the automatic runs are completed.
+The manual cloud executions verify workflow operation. Three successful scheduled executions have been verified on 22, 23 and 24 December 2026. Supporting evidence is provided below.
 
 ## Data Source
 
@@ -206,4 +206,33 @@ B.Tech in Computer Science and Engineering
 Python Core Developer Intern - CrunchyCode
 
 [GitHub Profile](https://github.com/aritra99-ops)
+
+
+## Verified Scheduled Execution Evidence
+
+The pipeline successfully executed automatically through GitHub Actions on three consecutive days without manual intervention.
+
+| Date | Workflow | Fetched | Valid | Reports | Status |
+|---|---|---:|---:|---:|---|
+| 22 December 2026 | [Run #4](https://github.com/aritra99-ops/crunchy-python-core-t4-aritra99-ops/actions/runs/50981381393) | 100 | 99 | 3 | Success |
+| 23 December 2026 | [Run #5](https://github.com/aritra99-ops/crunchy-python-core-t4-aritra99-ops/actions/runs/51256622304) | 100 | 100 | 3 | Success |
+| 24 December 2026 | [Run #6](https://github.com/aritra99-ops/crunchy-python-core-t4-aritra99-ops/actions/runs/51518129921) | 100 | 100 | 3 | Success |
+
+### Execution Results
+
+- Successful scheduled executions: 3
+- Total records fetched: 300
+- Valid records processed: 299
+- Invalid records removed: 1
+- Reports generated: 9
+- Automated tests passed: 34
+
+### Supporting Evidence
+
+- [Execution logs](logs/pipeline.log)
+- [Pytest report](reports/pytest_report.txt)
+- [22 December outputs](outputs/2026-12-22)
+- [23 December outputs](outputs/2026-12-23)
+- [24 December outputs](outputs/2026-12-24)
+- [GitHub Actions history](https://github.com/aritra99-ops/crunchy-python-core-t4-aritra99-ops/actions)
 
