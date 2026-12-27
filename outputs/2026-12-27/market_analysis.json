@@ -1,0 +1,156 @@
+{
+    "total_cryptocurrencies": 100,
+    "total_market_cap_usd": 1827291201973.0,
+    "total_volume_usd": 48403605760.0,
+    "average_24h_change_pct": -0.107,
+    "bitcoin_dominance_pct": 54.1642,
+    "rising_coins": 47,
+    "falling_coins": 49,
+    "unchanged_coins": 4,
+    "top_gainers": [
+        {
+            "name": "Pieverse",
+            "symbol": "PIEVERSE",
+            "current_price": 4.56,
+            "market_cap": 1259370250,
+            "price_change_percentage_24h": 13.03689
+        },
+        {
+            "name": "Midnight",
+            "symbol": "NIGHT",
+            "current_price": 0.03924658,
+            "market_cap": 651783609,
+            "price_change_percentage_24h": 5.82571
+        },
+        {
+            "name": "Bittensor",
+            "symbol": "TAO",
+            "current_price": 180.42,
+            "market_cap": 2116929021,
+            "price_change_percentage_24h": 4.79102
+        },
+        {
+            "name": "OKB",
+            "symbol": "OKB",
+            "current_price": 83.98,
+            "market_cap": 1763662794,
+            "price_change_percentage_24h": 3.30167
+        },
+        {
+            "name": "币安人生 (BinanceLife)",
+            "symbol": "币安人生",
+            "current_price": 0.563762,
+            "market_cap": 563761686,
+            "price_change_percentage_24h": 3.27255
+        }
+    ],
+    "top_losers": [
+        {
+            "name": "Bitway",
+            "symbol": "BTW",
+            "current_price": 0.705662,
+            "market_cap": 507109493,
+            "price_change_percentage_24h": -20.7241
+        },
+        {
+            "name": "Monero",
+            "symbol": "XMR",
+            "current_price": 389.87,
+            "market_cap": 7348700810,
+            "price_change_percentage_24h": -3.6007
+        },
+        {
+            "name": "Pepe",
+            "symbol": "PEPE",
+            "current_price": 3.76e-06,
+            "market_cap": 1583629645,
+            "price_change_percentage_24h": -3.32392
+        },
+        {
+            "name": "Arbitrum",
+            "symbol": "ARB",
+            "current_price": 0.103337,
+            "market_cap": 744560789,
+            "price_change_percentage_24h": -2.84173
+        },
+        {
+            "name": "Render",
+            "symbol": "RENDER",
+            "current_price": 1.009,
+            "market_cap": 561575412,
+            "price_change_percentage_24h": -2.0506
+        }
+    ],
+    "top_market_cap": [
+        {
+            "name": "Bitcoin",
+            "symbol": "BTC",
+            "current_price": 49181.0,
+            "market_cap": 989738265482,
+            "price_change_percentage_24h": 0.45507
+        },
+        {
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "current_price": 1576.91,
+            "market_cap": 192920233858,
+            "price_change_percentage_24h": 1.16934
+        },
+        {
+            "name": "Tether",
+            "symbol": "USDT",
+            "current_price": 0.999285,
+            "market_cap": 169806163711,
+            "price_change_percentage_24h": -0.0116
+        },
+        {
+            "name": "USDC",
+            "symbol": "USDC",
+            "current_price": 0.999688,
+            "market_cap": 69259192890,
+            "price_change_percentage_24h": -0.00481
+        },
+        {
+            "name": "BNB",
+            "symbol": "BNB",
+            "current_price": 467.21,
+            "market_cap": 61441956832,
+            "price_change_percentage_24h": 1.2607
+        },
+        {
+            "name": "XRP",
+            "symbol": "XRP",
+            "current_price": 0.80161,
+            "market_cap": 51099950344,
+            "price_change_percentage_24h": 0.06497
+        },
+        {
+            "name": "Solana",
+            "symbol": "SOL",
+            "current_price": 59.89,
+            "market_cap": 35737204209,
+            "price_change_percentage_24h": 0.16994
+        },
+        {
+            "name": "Figure Heloc",
+            "symbol": "FIGR_HELOC",
+            "current_price": 1.076,
+            "market_cap": 31020381997,
+            "price_change_percentage_24h": 1.21723
+        },
+        {
+            "name": "TRON",
+            "symbol": "TRX",
+            "current_price": 0.286369,
+            "market_cap": 27235225803,
+            "price_change_percentage_24h": 0.13337
+        },
+        {
+            "name": "Hyperliquid",
+            "symbol": "HYPE",
+            "current_price": 69.31,
+            "market_cap": 16289965569,
+            "price_change_percentage_24h": 0.84753
+        }
+    ]
+}
