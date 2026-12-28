@@ -1,0 +1,156 @@
+{
+    "total_cryptocurrencies": 99,
+    "total_market_cap_usd": 1769156055473.0,
+    "total_volume_usd": 71093061498.0,
+    "average_24h_change_pct": -1.6274,
+    "bitcoin_dominance_pct": 54.8859,
+    "rising_coins": 23,
+    "falling_coins": 72,
+    "unchanged_coins": 4,
+    "top_gainers": [
+        {
+            "name": "Pump.fun",
+            "symbol": "PUMP",
+            "current_price": 0.00319244,
+            "market_cap": 1107878405,
+            "price_change_percentage_24h": 2.84085
+        },
+        {
+            "name": "Sky",
+            "symbol": "SKY",
+            "current_price": 0.04444124,
+            "market_cap": 1026251163,
+            "price_change_percentage_24h": 1.08115
+        },
+        {
+            "name": "LEO Token",
+            "symbol": "LEO",
+            "current_price": 8.99,
+            "market_cap": 8271904719,
+            "price_change_percentage_24h": 1.01666
+        },
+        {
+            "name": "Rain",
+            "symbol": "RAIN",
+            "current_price": 0.00159135,
+            "market_cap": 1315071759,
+            "price_change_percentage_24h": 0.9668
+        },
+        {
+            "name": "POL (ex-MATIC)",
+            "symbol": "POL",
+            "current_price": 0.056097,
+            "market_cap": 594033939,
+            "price_change_percentage_24h": 0.62132
+        }
+    ],
+    "top_losers": [
+        {
+            "name": "Bitway",
+            "symbol": "BTW",
+            "current_price": 0.547419,
+            "market_cap": 393391487,
+            "price_change_percentage_24h": -22.58387
+        },
+        {
+            "name": "Starknet",
+            "symbol": "STRK",
+            "current_price": 0.056655,
+            "market_cap": 457526310,
+            "price_change_percentage_24h": -10.07753
+        },
+        {
+            "name": "Pearl",
+            "symbol": "PEARL",
+            "current_price": 1.31,
+            "market_cap": 546201944,
+            "price_change_percentage_24h": -8.84882
+        },
+        {
+            "name": "MemeCore",
+            "symbol": "M",
+            "current_price": 0.45858,
+            "market_cap": 1061092028,
+            "price_change_percentage_24h": -6.80545
+        },
+        {
+            "name": "Kaspa",
+            "symbol": "KAS",
+            "current_price": 0.0229588,
+            "market_cap": 639853283,
+            "price_change_percentage_24h": -4.92772
+        }
+    ],
+    "top_market_cap": [
+        {
+            "name": "Bitcoin",
+            "symbol": "BTC",
+            "current_price": 48251.0,
+            "market_cap": 971016509140,
+            "price_change_percentage_24h": -1.94624
+        },
+        {
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "current_price": 1553.35,
+            "market_cap": 190043139293,
+            "price_change_percentage_24h": -1.54797
+        },
+        {
+            "name": "Tether",
+            "symbol": "USDT",
+            "current_price": 0.999365,
+            "market_cap": 169819638561,
+            "price_change_percentage_24h": 0.0056
+        },
+        {
+            "name": "USDC",
+            "symbol": "USDC",
+            "current_price": 0.999691,
+            "market_cap": 69340663882,
+            "price_change_percentage_24h": -0.00145
+        },
+        {
+            "name": "BNB",
+            "symbol": "BNB",
+            "current_price": 458.19,
+            "market_cap": 60256114251,
+            "price_change_percentage_24h": -1.95275
+        },
+        {
+            "name": "XRP",
+            "symbol": "XRP",
+            "current_price": 0.77869,
+            "market_cap": 49638833317,
+            "price_change_percentage_24h": -2.93188
+        },
+        {
+            "name": "Solana",
+            "symbol": "SOL",
+            "current_price": 59.07,
+            "market_cap": 35247894579,
+            "price_change_percentage_24h": -1.45134
+        },
+        {
+            "name": "TRON",
+            "symbol": "TRX",
+            "current_price": 0.285249,
+            "market_cap": 27128659660,
+            "price_change_percentage_24h": -0.39623
+        },
+        {
+            "name": "Hyperliquid",
+            "symbol": "HYPE",
+            "current_price": 68.3,
+            "market_cap": 16049867668,
+            "price_change_percentage_24h": -1.12499
+        },
+        {
+            "name": "Zcash",
+            "symbol": "ZEC",
+            "current_price": 787.32,
+            "market_cap": 13463763658,
+            "price_change_percentage_24h": -2.59887
+        }
+    ]
+}
