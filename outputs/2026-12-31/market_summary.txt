@@ -1,0 +1,49 @@
+CRYPTOCURRENCY MARKET REPORT
+==================================================
+
+Source: CoinGecko
+Currency: USD
+
+MARKET OVERVIEW
+--------------------------------------------------
+Cryptocurrencies: 100
+Total market cap: $1,878,994,251,529.00
+24h trading volume: $194,996,575,257.00
+Average 24h change: 2.62%
+Bitcoin dominance (dataset): 54.75%
+Rising coins: 76
+Falling coins: 23
+Unchanged coins: 1
+
+TOP GAINERS
+--------------------------------------------------
+Starknet (STRK): +28.81%
+Dash (DASH): +20.33%
+Lighter (LIT): +17.90%
+NEAR Protocol (NEAR): +15.28%
+Magma Finance (MAGMA): +14.16%
+
+TOP LOSERS
+--------------------------------------------------
+Bittensor (TAO): -11.06%
+Pieverse (PIEVERSE): -10.04%
+币安人生 (BinanceLife) (币安人生): -4.48%
+JUST (JST): -4.42%
+MemeCore (M): -4.07%
+
+TOP CRYPTOCURRENCIES BY MARKET CAP
+--------------------------------------------------
+1. Bitcoin: $1,028,667,812,527.00
+2. Ethereum: $201,020,683,706.00
+3. Tether: $169,330,810,736.00
+4. USDC: $68,997,933,650.00
+5. BNB: $62,641,682,283.00
+6. XRP: $48,816,252,602.00
+7. Solana: $36,446,181,208.00
+8. Figure Heloc: $29,761,859,996.00
+9. TRON: $27,199,894,803.00
+10. Zcash: $17,746,956,631.00
+
+==================================================
+Statistics cover the collected dataset only.
+For educational purposes, not investment advice.
